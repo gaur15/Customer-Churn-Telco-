@@ -1,0 +1,56 @@
+{
+  "customers": 7043,
+  "churn_rate": 0.2653698707936959,
+  "churn_month_to_month": 0.4270967741935484,
+  "churn_two_year": 0.02831858407079646,
+  "contract_z": 29.72249688587788,
+  "contract_p": 0.0,
+  "cv_roc_auc": {
+    "Logistic Regression": [
+      0.8442,
+      0.0148
+    ],
+    "Random Forest": [
+      0.8441,
+      0.0137
+    ],
+    "Gradient Boosting": [
+      0.8444,
+      0.0127
+    ]
+  },
+  "selected_model": "Gradient Boosting",
+  "test_roc_auc": 0.8460461560355984,
+  "test_pr_auc": 0.6564281549697878,
+  "test_baseline_pr_auc": 0.26519023282226006,
+  "test_roc_auc_ci": [
+    0.8251075496709671,
+    0.8651563520042351
+  ],
+  "targeting": [
+    {
+      "contact_top": "10%",
+      "churners_captured": 0.283,
+      "lift_vs_random": 2.83,
+      "monthly_revenue_at_risk_captured": 0.306
+    },
+    {
+      "contact_top": "20%",
+      "churners_captured": 0.503,
+      "lift_vs_random": 2.52,
+      "monthly_revenue_at_risk_captured": 0.538
+    },
+    {
+      "contact_top": "30%",
+      "churners_captured": 0.664,
+      "lift_vs_random": 2.21,
+      "monthly_revenue_at_risk_captured": 0.693
+    }
+  ],
+  "monthly_revenue_at_risk_test": 34315.4,
+  "tier_churn_rates": {
+    "Low": 0.088,
+    "Medium": 0.418,
+    "High": 0.72
+  }
+}
